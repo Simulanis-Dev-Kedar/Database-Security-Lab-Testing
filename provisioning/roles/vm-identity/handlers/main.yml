@@ -1,5 +1,0 @@
----
-- name: Restart Wazuh for VM identity
-  ansible.builtin.systemd:
-    name: wazuh-agent
-    state: restarted

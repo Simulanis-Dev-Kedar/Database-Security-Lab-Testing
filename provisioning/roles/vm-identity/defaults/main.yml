@@ -1,6 +1,0 @@
----
-mcte_team: ""
-mcte_arena_id: ""
-mcte_sandbox_id: ""
-mcte_exercise_id: ""
-mcte_vm_id: "{{ ansible_machine_id }}"

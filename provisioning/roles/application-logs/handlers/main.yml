@@ -1,5 +1,0 @@
----
-- name: Restart Wazuh for application logs
-  ansible.builtin.systemd:
-    name: wazuh-agent
-    state: restarted
