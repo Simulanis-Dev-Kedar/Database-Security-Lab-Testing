@@ -68,7 +68,7 @@
       loop: "{{ wazuh_allowed_ports }}"
 
 - name: Configure MCTE Golden Image VMs
-  hosts: mcte-vms
+  hosts: mctevms
   become: true
   gather_facts: true
 
